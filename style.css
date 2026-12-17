@@ -1,0 +1,26 @@
+:root{color-scheme:dark;font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#fafbff;background:#090b11;--ice:#79b3ff}
+*{box-sizing:border-box}
+body{margin:auto;width:min(100% - 40px,1024px)}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+header{padding:24px 0}
+a{color:var(--ice);text-underline-offset:4px}
+.logo{font-weight:950;font-size:26px;color:white;letter-spacing:-1.3px;text-decoration:none;font-style:italic}
+header nav,footer{font-size:15px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;margin:4vh 0 44px}
+h1,h2{letter-spacing:-.055em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,75px);margin:20px 0}
+h2{font-size:30px;margin-top:36px}
+p{color:#bcc5d6;margin-bottom:24px}
+small,.eyebrow{color:var(--ice);font-size:13px;font-weight:bold;letter-spacing:1.4px;text-transform:uppercase}
+.hero img{width:100%;max-height:600px;object-fit:contain}
+.demo{border-radius:28px;overflow:hidden;background:#171c26;padding:24px}
+.demo img{width:calc(100% + 48px);margin:-24px -24px 16px}
+.demo h2{font-size:25px;margin:0 0 14px}
+.row{padding:13px 0;border-bottom:1px solid #303746}
+select,button,.cta{background:#235bff;color:white;border:none;border-radius:13px;font:inherit;font-weight:650;padding:13px;text-decoration:none;display:inline-block}
+select{background:#2c3446;padding:8px}
+input{accent-color:#235bff;width:20px;height:20px;vertical-align:middle}
+button{width:100%;cursor:pointer}
+article{max-width:690px;margin:55px auto}
+footer{margin-top:65px;padding:25px 0;border-top:1px solid #353947}
+@media(max-width:740px){.hero{grid-template-columns:1fr;gap:22px}header{padding:14px 0}.demo{padding:18px}.demo img{width:calc(100% + 36px);margin:-18px -18px 14px}}
